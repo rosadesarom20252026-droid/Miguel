@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Júlia IA",
+  "description": "Plataforma neutra para configurar dados, fotos e catálogo do negócio, testar a atendente Júlia IA por voz e texto ao vivo, analisar resultados e liberar a ativação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
